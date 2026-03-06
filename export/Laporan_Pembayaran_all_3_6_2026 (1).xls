@@ -1,0 +1,105 @@
+<meta charset='utf-8'><style>table, th, td { border: 1px solid black; border-collapse: collapse; }</style><table class="table table-hover align-middle mb-0">
+                                <thead class="bg-light">
+                                    <tr>
+                                        <th class="ps-4">Penyewa</th>
+                                        <th>Item</th>
+                                        <th>Nominal</th>
+                                        <th>Metode</th>
+                                        <th>Bukti</th>
+                                        <th>Status</th>
+                                        <th class="text-center">Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                                                            <tr>
+                                            <td class="ps-4">
+                                                <div class="fw-bold">Imam Rifandi</div>
+                                                <small class="text-muted">06 March 2026</small>
+                                            </td>
+                                            <!-- <td><span class="badge bg-light text-dark fw-normal border">Iuran Sampah</span></td> -->
+                                            <td><span class="badge bg-light text-dark fw-normal">Iuran Sampah</span></td>
+                                            <td><strong>Rp 45.000</strong></td>
+                                            <td><small>Scan QRIS</small></td>
+                                            <td><small>Scan QRIS</small></td>
+                                            <td>
+                                                <a href="uploads/1772801481_WhatsApp Image 2024-12-07 at 13.29.42.jpeg" target="_blank">
+                                                    <img src="uploads/1772801481_WhatsApp Image 2024-12-07 at 13.29.42.jpeg" class="rounded shadow-sm" style="width: 40px; height: 40px; object-fit: cover;">
+                                                </a>
+                                            </td>
+                                            <td>
+                                                <span class="badge rounded-pill px-3 bg-success-subtle text-success">
+                                                    Verified                                                </span>
+                                            </td>
+
+                                            <td class="text-center">
+                                                <div class="d-flex justify-content-center gap-1">
+                                                    
+                                                    <button class="btn btn-sm btn-outline-danger hapus-btn" data-id="5" title="Hapus">
+                                                        <i class="bi bi-trash"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                                                            <tr>
+                                            <td class="ps-4">
+                                                <div class="fw-bold">Incube Solutions</div>
+                                                <small class="text-muted">06 March 2026</small>
+                                            </td>
+                                            <!-- <td><span class="badge bg-light text-dark fw-normal border">Iuran Sampah</span></td> -->
+                                            <td><span class="badge bg-light text-dark fw-normal">Iuran Sampah</span></td>
+                                            <td><strong>Rp 30.000</strong></td>
+                                            <td><small>Scan QRIS</small></td>
+                                            <td><small>Scan QRIS</small></td>
+                                            <td>
+                                                <a href="uploads/1772800005_signature.png" target="_blank">
+                                                    <img src="uploads/1772800005_signature.png" class="rounded shadow-sm" style="width: 40px; height: 40px; object-fit: cover;">
+                                                </a>
+                                            </td>
+                                            <td>
+                                                <span class="badge rounded-pill px-3 bg-warning-subtle text-warning">
+                                                    Pending                                                </span>
+                                            </td>
+
+                                            <td class="text-center">
+                                                <div class="d-flex justify-content-center gap-1">
+                                                                                                            <button class="btn btn-sm btn-success verifikasi-btn" data-id="4" title="Verifikasi">
+                                                            <i class="bi bi-check-lg"></i>
+                                                        </button>
+                                                    
+                                                    <button class="btn btn-sm btn-outline-danger hapus-btn" data-id="4" title="Hapus">
+                                                        <i class="bi bi-trash"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                                                            <tr>
+                                            <td class="ps-4">
+                                                <div class="fw-bold">Reynildha</div>
+                                                <small class="text-muted">06 March 2026</small>
+                                            </td>
+                                            <!-- <td><span class="badge bg-light text-dark fw-normal border">Iuran Kebersihan</span></td> -->
+                                            <td><span class="badge bg-light text-dark fw-normal">Iuran Kebersihan</span></td>
+                                            <td><strong>Rp 150.000</strong></td>
+                                            <td><small>Transfer Dana</small></td>
+                                            <td><small>Transfer Dana</small></td>
+                                            <td>
+                                                <a href="uploads/1772797920_59aba7759778ca961ba062b03df25196-removebg-preview.png" target="_blank">
+                                                    <img src="uploads/1772797920_59aba7759778ca961ba062b03df25196-removebg-preview.png" class="rounded shadow-sm" style="width: 40px; height: 40px; object-fit: cover;">
+                                                </a>
+                                            </td>
+                                            <td>
+                                                <span class="badge rounded-pill px-3 bg-success-subtle text-success">
+                                                    Verified                                                </span>
+                                            </td>
+
+                                            <td class="text-center">
+                                                <div class="d-flex justify-content-center gap-1">
+                                                    
+                                                    <button class="btn btn-sm btn-outline-danger hapus-btn" data-id="3" title="Hapus">
+                                                        <i class="bi bi-trash"></i>
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                                                    </tbody>
+                            </table>
